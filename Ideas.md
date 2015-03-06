@@ -1,0 +1,1 @@
+* mapillary all around Pompei;
