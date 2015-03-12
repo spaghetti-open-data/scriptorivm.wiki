@@ -1,5 +1,5 @@
 ##Tasks for everyone
-* mapillary all around Pompei
+* mapillary all around Pompeii
 
 ##Tasks for open data folks
 * collect and organize all public geospatial data
